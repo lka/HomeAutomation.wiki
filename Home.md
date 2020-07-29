@@ -14,6 +14,12 @@ Meanwhile I found a solution for my roller shutters. Behind each wall switch I h
 
 But there was a project k3s from rancher labs. I had some difficulties to get it started but now it works like a charm.
 
-## Required preconditions for home automation
+## Required preconditions for Home Automation
 
 All switches and power sockets should work as expected. The home automation should be an add on to do things automatically and it should be normally invisible. If automation doesn't work you should be able to do it by hand. Have a history, a logfile for errors, a description and a backup. Always have one in reserve....
+
+## Automate the garden irrigation
+
+I have divided my garden with 7 zone valves, all with gardena valves 24V AC and connected to 25 mm water distibution in 3 boxes.
+
+They can be controlled by a garden irrigation controller for 8 zones, that's a simple scheduler with a bad operation concept. The controller resides in my garage. I decided not to replace it, but to be able to switch between gardena and my raspberry pi and to replace the gardena transformator with an electronic one in a wall box.
