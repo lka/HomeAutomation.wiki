@@ -20,13 +20,13 @@ All switches and power sockets should work as expected. The home automation shou
 
 ## Automate the garden irrigation
 
-I have divided my garden with 7 zone valves, all with gardena valves 24V AC and connected to 25 mm water distibution in 3 boxes.
+I have divided my garden with 7 zone valves, all with gardena valves 24V AC and connected to 25 mm water distibution in 3 valve boxes.
 
 [[/images/Beregnung.svg|Garden with 7 zones]]
 
-They can be controlled by a garden irrigation controller for 8 zones, that's a simple scheduler with a bad operation concept. The controller resides in my garage. I decided not to replace it, but to be able to switch between gardena and my raspberry pi and to replace the gardena transformer with an electronic one in a wall box.
+They can be controlled by a gardena irrigation controller for 8 zones, that's a simple scheduler with a bad operation concept. The controller resides in my garage. I decided not to replace it, but to be able to switch between gardena and my raspberry pi and to replace the gardena transformer with an electronic one in a wall box.
 
-On the DIN-rails are the transformers from 230V AC to 24V AC and 230V AC to 5V DC, one fuse for the 230V AC, the Raspberry Pi 3 B+, one relays-board with 8 relays.
+On the DIN-rails in the wall box are the transformers from 230V AC to 24V AC and 230V AC to 5V DC, one fuse for the 230V AC, the Raspberry Pi 3 B+, one relays-board with 8 relays.
 
 [[/images/wallbox_open_S.jpg|The open wallbox]]
 
