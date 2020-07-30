@@ -18,6 +18,5 @@ But there was a project k3s from rancher labs. I had some difficulties to get it
 
 All switches and power sockets should work as expected. The home automation should be an add on to do things automatically and it should be normally invisible. If automation doesn't work you should be able to do it by hand. Have a history, a logfile for errors, a description and a backup. Always have one in reserve....
 
-## Automate the garden irrigation
-[[Automate the garden irrigation|Automate the garden irrigation]]
+## [[Automate the garden irrigation|Automate the garden irrigation]]
 
