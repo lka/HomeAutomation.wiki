@@ -29,4 +29,4 @@ They can be controlled by a gardena irrigation controller for 8 zones, that's a 
 On the DIN-rails in the wall box are the transformers from 230V AC to 24V AC and 230V AC to 5V DC, one fuse for the 230V AC, the Raspberry Pi 3 B+, one relays-board with 8 relays.
 
 [[/images/wallbox_open_S.jpg|The open wallbox]]
-
+[[/images/wallbox_closed_S.jpg|The closed wallbox with gardena controller]]
