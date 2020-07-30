@@ -36,3 +36,34 @@ And this is the menu of the garden in Home Assistant:
 [[/images/Oberflaeche1.png|each blue arrow can switch on or off the valve]]
 [[/images/Oberflaeche2.png|here I can select the day and the duration]]
 
+### The automation
+
+I have three types of irrigation
+* Beete - flower beds
+* Rasen - lawn
+* Hecke - hedge
+
+The triggers for the automation are 
+* 4 h before sunset for the lawn
+* sunrise for the flower beds
+* sundown for the hedge
+
+The conditions are 
+* day_of_week is selected in the array for the days where it should work
+* AND next day it will not rain more than 5 mm
+
+THEN script for the type will be started
+
+The three scripts do this:
+* start zone
+* wait time in hh:mm set for the zone
+* stop zone
+* wait 1 minute
+* start next zone
+* wait time in hh:mm set for the next zone
+* stop next zone
+* wait 1 minute
+* and so on
+
+the logbook shows something like this:
+[[/images/logbook.png|logbook with the flower beds]]
