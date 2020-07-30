@@ -30,3 +30,9 @@ On the DIN-rails in the wall box are the transformers from 230V AC to 24V AC and
 
 [[/images/wallbox_open_S.jpg|The open wallbox]]
 [[/images/wallbox_closed_S.jpg|The closed wallbox with gardena controller]]
+
+And this is the menu of the garden in Home Assistant:
+
+[[/images/Oberflaeche1.png|each blue arrow can switch on or off the valve]]
+[[/images/Oberflaeche2.png|here I can select the day and the duration]]
+
