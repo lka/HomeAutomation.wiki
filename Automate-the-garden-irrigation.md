@@ -1,4 +1,3 @@
-# Automate the garden irrigation
 
 I have divided my garden with 7 zone valves, all with gardena valves 24V AC and connected to 25 mm water distibution in 3 valve boxes.
 
