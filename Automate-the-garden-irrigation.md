@@ -15,6 +15,9 @@ And this is the menu of the garden in Home Assistant:
 [[/images/Oberflaeche1.png|each blue arrow can switch on or off the valve]]
 [[/images/Oberflaeche2.png|here I can select the day and the duration]]
 
+* Each blue arrow can switch on or off the valve (zone)
+* For each valve I can select the day when it should work and the duration for the irrigation
+
 ### The automation
 
 I have three types of irrigation
@@ -29,7 +32,7 @@ The triggers for the automation are
 
 The conditions are 
 * day_of_week is selected in the array for the days where it should work
-* AND next day it will not rain more than 5 mm
+* AND next 24 hours it will not rain more than 5 mm per square meter
 
 THEN script for the type will be started
 
@@ -44,5 +47,17 @@ The three scripts do this:
 * wait 1 minute
 * and so on
 
-the logbook shows something like this:
+The logbook shows something like this:
 [[/images/logbook.png|logbook with the flower beds]]
+
+## Some constraints
+
+In the documentation of Home Assistant there exists an example for the irrigation, but this examples uses Dark Sky for the precipitation. On March 31, 2020 Dark Sky was acquired by Apple and is no longer allowing new API registrations. The Dark Sky API will continue to function for existing users through the end of 2021, but it is no longer possible to obtain an API key for new users.
+I decided to use YR and sensor.weather_precipitation to get the amount of rain for the next 24 hours. I hope norway will not be bought by google.
+
+## Next steps
+
+* add general stop button for all valves
+* accumulation of the rain in the last 24 hours
+* perhaps measurement of the soil moisture
+* test whether a reset of the power supply during irrigation leads to failures (don't waste water)
