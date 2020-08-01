@@ -20,3 +20,4 @@ All switches and power sockets should work as expected. The home automation shou
 
 ## [[Automate the garden irrigation|Automate the garden irrigation]]
 
+## [[Sensors and switches in home assistant|Sensors and switches in home assistant]]
