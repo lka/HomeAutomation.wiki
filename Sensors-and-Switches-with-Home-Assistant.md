@@ -8,5 +8,8 @@ It's standardized. But each brand uses it's own implementation of the standard. 
 
 Philipps Hue lights are working with Hue bridge, the bridge will be found by home assistant automatically. I'm using the bridge with alexa to switch lights on and off.
 
-For window sensors I wanted to use aqara sensors. But I didn't want to use a chinese cloud. Therefor I bought a ConBee II stick to have an integration into home assistant.
+For window sensors I wanted to use aqara sensors. But I didn't want to use a chinese cloud. Therefore I bought a ConBee II stick to have an integration into home assistant.
+
+For this you need two parts. One is the integration which connects home assistant to a software which is using the ConBee stick to connect to the zigbee devices.
+This second part is easiest running as an addon to home assistant.
 
