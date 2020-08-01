@@ -12,4 +12,4 @@ For window sensors I wanted to use aqara sensors. But I didn't want to use a chi
 
 For this you need two parts. One is the integration which connects home assistant to a software which is using the ConBee stick to connect to the zigbee devices.
 This second part is easiest running as an addon to home assistant.
-
+To use an addon of home assistant you have to have a supervisor. That means you have to install home assistant with its OS and not as part of kubernetes. I had a sparse raspi II and installed it with its image on a 32GB card. 27 minutes later it was identified as homeassistant in my network.
